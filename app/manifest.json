@@ -1,0 +1,24 @@
+
+{
+  "id": "./",
+  "name": "La chasse aux couronnes",
+  "short_name": "Chasse aux couronnes",
+  "description": "La chasse aux couronnes - TP Designworks",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#080808",
+  "icons": [
+    {
+      "src": "https://lh3.googleusercontent.com/d/1P1p9Y07CH5koYQeatI-woD_ewVrs2ub_",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://lh3.googleusercontent.com/d/1P1p9Y07CH5koYQeatI-woD_ewVrs2ub_",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
