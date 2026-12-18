@@ -4,111 +4,71 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <title>La chasse aux couronnes</title>
-
   <meta name="theme-color" content="#080808">
   <meta name="description" content="La chasse aux couronnes - TP Designworks">
-
   <link rel="manifest" href="./manifest.json">
-  <link rel="apple-touch-icon"
-        href="https://lh3.googleusercontent.com/d/1P1p9Y07CH5koYQeatI-woD_ewVrs2ub_">
-
+  <link rel="apple-touch-icon" href="https://lh3.googleusercontent.com/d/1P1p9Y07CH5koYQeatI-woD_ewVrs2ub_">
+  <title>La chasse aux couronnes</title>
   <style>
-    * {
-      box-sizing: border-box;
-    }
-
-    html, body {
+    * { box-sizing: border-box; }
+    body {
       margin: 0;
-      padding: 0;
-      width: 100%;
-      height: 100%;
-      overflow: hidden;
-      background: #080808;
-      font-family: Arial, sans-serif;
-    }
-
-    #game {
-      width: 100%;
-      height: 100%;
-      border: 0;
-      display: block;
-      background: #080808;
-    }
-
-    #loading {
-      position: fixed;
-      inset: 0;
-      z-index: 2;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
+      min-height: 100vh;
       background: #080808;
       color: #d6ad55;
+      font-family: Arial, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
       text-align: center;
       padding: 25px;
     }
-
-    #loading img {
-      width: 110px;
-      height: 110px;
+    main { max-width: 420px; }
+    img {
+      width: 150px;
+      height: 150px;
       object-fit: contain;
       margin-bottom: 25px;
     }
-
-    #loading p {
+    h1 {
+      font-family: Georgia, serif;
+      font-size: 25px;
       letter-spacing: 2px;
-      font-size: 13px;
+      line-height: 1.5;
     }
-
-    .hidden {
-      display: none !important;
+    p {
+      color: #c9c1b0;
+      line-height: 1.7;
+      margin: 25px 0;
+    }
+    a {
+      display: inline-block;
+      padding: 17px 25px;
+      background: linear-gradient(135deg,#f3d58c,#b88632);
+      color: #080808;
+      text-decoration: none;
+      font-weight: bold;
+      letter-spacing: 1px;
+      border-radius: 5px;
+    }
+    small {
+      display: block;
+      margin-top: 35px;
+      color: #8d774d;
+      letter-spacing: 2px;
     }
   </style>
 </head>
-
 <body>
-
-  <div id="loading">
-    <img
-      src="https://lh3.googleusercontent.com/d/1P1p9Y07CH5koYQeatI-woD_ewVrs2ub_"
-      alt="TP Designworks"
-    >
-    <p>LA CHASSE AUX COURONNES</p>
-    <p>Chargement du jeu...</p>
-  </div>
-
-  <iframe
-    id="game"
-    title="La chasse aux couronnes"
-    allow="autoplay; fullscreen"
-    allowfullscreen
-  ></iframe>
-
-  <script>
-    const GAME_URL =
-      "https://script.google.com/macros/s/AKfycbyUhg3OUivC1mMuGdiXBfNH3loGJ1377W7E1SC7b4xdEHQNElkHrjuDc7D_eChL7ws2/exec";
-
-    const iframe = document.getElementById("game");
-    const loading = document.getElementById("loading");
-
-    iframe.src = GAME_URL + window.location.search;
-
-    iframe.addEventListener("load", function () {
-      loading.classList.add("hidden");
-    });
-
-    if ("serviceWorker" in navigator) {
-      window.addEventListener("load", function () {
-        navigator.serviceWorker.register("./sw.js")
-          .catch(function (error) {
-            console.log("Service worker :", error);
-          });
-      });
-    }
-  </script>
-
+  <main>
+    <img src="https://lh3.googleusercontent.com/d/1P1p9Y07CH5koYQeatI-woD_ewVrs2ub_" alt="TP Designworks">
+    <h1>LA CHASSE AUX COURONNES</h1>
+    <p>Bienvenue dans l'univers TP Designworks.<br>
+    Ta chasse commence ici.</p>
+    <a href="https://script.google.com/macros/s/AKfycbyUhg3OUivC1mMuGdiXBfNH3loGJ1377W7E1SC7b4xdEHQNElkHrjuDc7D_eChL7ws2/exec">
+      ENTRER DANS LE JEU
+    </a>
+    <small>TP DESIGNWORKS · 2027</small>
+  </main>
 </body>
 </html>
